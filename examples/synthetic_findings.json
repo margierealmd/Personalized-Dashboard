@@ -1,0 +1,52 @@
+[
+  {
+    "id": "DEMO-OVERLORD-001",
+    "claim": "Synthetic local audit controller passed its own bounded checks; owner approval pending.",
+    "source_evidence": "VERIFIED",
+    "test_status": "PASS",
+    "requires_domain_review": false,
+    "domain_review_verified": false,
+    "owner_accepted": false,
+    "deployment_verified": false
+  },
+  {
+    "id": "DEMO-SME-001",
+    "claim": "Synthetic original reference navigation fails in the target revision.",
+    "source_evidence": "VERIFIED",
+    "test_status": "FAIL",
+    "requires_domain_review": false,
+    "domain_review_verified": false,
+    "owner_accepted": false,
+    "deployment_verified": false
+  },
+  {
+    "id": "DEMO-SL-001",
+    "claim": "Synthetic manuscript chart renderer fails because a dependency is unavailable.",
+    "source_evidence": "VERIFIED",
+    "test_status": "FAIL",
+    "requires_domain_review": true,
+    "domain_review_verified": false,
+    "owner_accepted": false,
+    "deployment_verified": false
+  },
+  {
+    "id": "DEMO-EHR-001",
+    "claim": "Synthetic clinical UI looks connected, but live server authorization and save/reload were not tested.",
+    "source_evidence": "VERIFIED",
+    "test_status": "NOT_RUN",
+    "requires_domain_review": true,
+    "domain_review_verified": false,
+    "owner_accepted": false,
+    "deployment_verified": false
+  },
+  {
+    "id": "DEMO-SOLUTIONS-001",
+    "claim": "Synthetic desktop host loads a demonstration page; external integration was not exercised.",
+    "source_evidence": "SIMULATED",
+    "test_status": "NOT_RUN",
+    "requires_domain_review": false,
+    "domain_review_verified": false,
+    "owner_accepted": false,
+    "deployment_verified": false
+  }
+]
